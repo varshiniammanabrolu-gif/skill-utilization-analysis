@@ -1,0 +1,121 @@
+employee_id,department,role,match_score,skill_gaps,underutilized_skills,category,suggested_role,suggested_role_score
+E001,Operations,Project Manager,36.4,"Communication (-4), Project Management (-1), Excel (-2)","Power BI, APIs",Skill Gap,Project Manager,36.4
+E002,HR,HR Executive,100.0,,"Linux, APIs, Docker, Power BI",Underutilized,HR Executive,100.0
+E003,Engineering,Backend Developer,57.1,"Python (-4), Git (-2)","Communication, Power BI",Skill Gap,Backend Developer,57.1
+E004,HR,HR Executive,45.5,"Communication (-2), Recruitment (-4)",,Skill Gap,HR Executive,45.5
+E005,Analytics,Data Scientist,100.0,,,Well Aligned,Data Scientist,100.0
+E006,HR,HR Executive,90.9,Recruitment (-1),"Machine Learning, APIs, Statistics",Underutilized,HR Executive,90.9
+E007,Analytics,Data Analyst,94.1,Statistics (-1),Recruitment,Well Aligned,Data Analyst,94.1
+E008,Operations,Project Manager,81.8,"Project Management (-1), Excel (-1)","Python, Cloud, APIs",Underutilized,Project Manager,81.8
+E009,Engineering,DevOps Engineer,73.3,"Git (-2), Linux (-2)","Power BI, Project Management, Communication",Underutilized,DevOps Engineer,73.3
+E010,Operations,Project Manager,72.7,"Project Management (-1), Excel (-2)","Statistics, Recruitment",Underutilized,Project Manager,72.7
+E011,Engineering,Backend Developer,85.7,Git (-2),,Well Aligned,Backend Developer,85.7
+E012,Engineering,Backend Developer,57.1,"SQL (-1), APIs (-2), Git (-3)","Communication, Recruitment, Docker",Skill Gap,Backend Developer,57.1
+E013,Engineering,Backend Developer,85.7,"SQL (-1), APIs (-1)",Project Management,Well Aligned,Backend Developer,85.7
+E014,Analytics,Data Scientist,60.0,"Machine Learning (-4), SQL (-2)",,Needs Upskilling,Data Scientist,60.0
+E015,Analytics,Data Scientist,46.7,"Python (-4), Machine Learning (-4)",Project Management,Skill Gap,Data Scientist,46.7
+E016,Operations,Project Manager,90.9,Project Management (-1),,Well Aligned,Project Manager,90.9
+E017,Operations,Project Manager,63.6,"Project Management (-2), Excel (-2)",,Needs Upskilling,Project Manager,63.6
+E018,Engineering,DevOps Engineer,73.3,"Cloud (-2), Docker (-1), Git (-1)",,Needs Upskilling,DevOps Engineer,73.3
+E019,Analytics,Data Analyst,88.2,"SQL (-1), Power BI (-1)","Project Management, Git",Underutilized,Data Analyst,88.2
+E020,Analytics,Data Scientist,66.7,"Python (-1), Statistics (-2), SQL (-2)",,Needs Upskilling,Data Scientist,66.7
+E021,HR,HR Executive,72.7,Excel (-3),,Needs Upskilling,HR Executive,72.7
+E022,Operations,Project Manager,54.5,"Project Management (-4), Excel (-1)","SQL, APIs, Cloud, Power BI",Skill Gap,Project Manager,54.5
+E023,Analytics,Data Scientist,60.0,"Python (-1), Statistics (-2), SQL (-3)","Recruitment, Cloud, Project Management, Excel",Underutilized,Data Scientist,60.0
+E024,Analytics,Data Analyst,82.4,Statistics (-3),"Project Management, Communication",Underutilized,Data Analyst,82.4
+E025,Engineering,Backend Developer,85.7,Git (-2),,Well Aligned,Backend Developer,85.7
+E026,Operations,Project Manager,54.5,"Project Management (-4), Excel (-1)",Docker,Skill Gap,Project Manager,54.5
+E027,Analytics,Data Analyst,52.9,"SQL (-4), Excel (-1), Power BI (-1), Statistics (-2)","Linux, APIs",Skill Gap,Data Analyst,52.9
+E028,Operations,Project Manager,81.8,Communication (-2),"Docker, Statistics, Recruitment",Underutilized,Project Manager,81.8
+E029,Engineering,DevOps Engineer,60.0,"Cloud (-1), Docker (-2), Git (-2), Linux (-1)",Recruitment,Needs Upskilling,DevOps Engineer,60.0
+E030,Engineering,Backend Developer,85.7,"Python (-1), SQL (-1)",Recruitment,Well Aligned,Backend Developer,85.7
+E031,Analytics,Data Analyst,82.4,Python (-3),"Recruitment, Cloud",Underutilized,Data Analyst,82.4
+E032,Operations,Project Manager,90.9,Excel (-1),"Power BI, Cloud",Underutilized,Project Manager,90.9
+E033,Operations,Project Manager,100.0,,"Docker, Git, Power BI",Underutilized,Project Manager,100.0
+E034,Engineering,Backend Developer,92.9,Git (-1),"Project Management, Communication, Recruitment",Underutilized,Backend Developer,92.9
+E035,Analytics,Data Scientist,53.3,"Python (-1), Machine Learning (-4), SQL (-2)","Linux, Docker, Recruitment",Skill Gap,Data Scientist,53.3
+E036,Analytics,Data Scientist,66.7,"Python (-2), Machine Learning (-2), Statistics (-1)","Project Management, Docker",Underutilized,Data Scientist,66.7
+E037,Engineering,DevOps Engineer,100.0,,"Excel, Recruitment, SQL",Underutilized,DevOps Engineer,100.0
+E038,HR,HR Executive,63.6,"Communication (-1), Recruitment (-2), Excel (-1)",Statistics,Needs Upskilling,HR Executive,63.6
+E039,Analytics,Data Scientist,80.0,"Python (-1), Machine Learning (-2)",,Needs Upskilling,Data Scientist,80.0
+E040,Analytics,Data Scientist,86.7,Statistics (-2),"Power BI, APIs, Git",Underutilized,Backend Developer,100.0
+E041,HR,HR Executive,90.9,Recruitment (-1),"Project Management, APIs, Power BI",Underutilized,HR Executive,90.9
+E042,Engineering,DevOps Engineer,60.0,"Git (-2), Linux (-4)","Recruitment, Statistics",Underutilized,DevOps Engineer,60.0
+E043,Engineering,Backend Developer,85.7,Git (-2),"Cloud, Recruitment",Underutilized,Backend Developer,85.7
+E044,Operations,Project Manager,9.1,"Communication (-4), Project Management (-4), Excel (-2)","Git, Statistics, Python",Skill Gap,Data Scientist,53.3
+E045,Engineering,Backend Developer,64.3,"SQL (-2), APIs (-1), Git (-2)","Cloud, Power BI",Underutilized,Backend Developer,64.3
+E046,Operations,Project Manager,100.0,,"Machine Learning, Cloud",Underutilized,Project Manager,100.0
+E047,Engineering,DevOps Engineer,100.0,,"SQL, Recruitment, Statistics",Underutilized,DevOps Engineer,100.0
+E048,Engineering,Backend Developer,92.9,Python (-1),"Docker, Project Management",Underutilized,Backend Developer,92.9
+E049,Engineering,Backend Developer,85.7,Git (-2),Power BI,Well Aligned,Backend Developer,85.7
+E050,HR,HR Executive,81.8,Excel (-2),,Needs Upskilling,HR Executive,81.8
+E051,Engineering,Backend Developer,92.9,Python (-1),"Machine Learning, Statistics, Project Management",Underutilized,Backend Developer,92.9
+E052,Operations,Project Manager,72.7,"Communication (-2), Project Management (-1)",SQL,Needs Upskilling,Project Manager,72.7
+E053,Analytics,Data Scientist,66.7,"Machine Learning (-2), Statistics (-1), SQL (-2)","Communication, Power BI, APIs",Underutilized,Data Scientist,66.7
+E054,Engineering,DevOps Engineer,40.0,"Cloud (-2), Git (-3), Linux (-4)","Communication, APIs",Skill Gap,DevOps Engineer,40.0
+E055,Analytics,Data Scientist,73.3,Python (-4),"Power BI, Recruitment",Underutilized,Data Scientist,73.3
+E056,HR,HR Executive,72.7,"Communication (-2), Recruitment (-1)",,Needs Upskilling,HR Executive,72.7
+E057,Analytics,Data Scientist,46.7,"Machine Learning (-4), Statistics (-4)","Excel, APIs, Docker",Skill Gap,Backend Developer,78.6
+E058,Analytics,Data Analyst,88.2,"Python (-1), Statistics (-1)",Cloud,Well Aligned,Data Analyst,88.2
+E059,Engineering,Backend Developer,100.0,,"Project Management, Statistics, Cloud",Underutilized,Backend Developer,100.0
+E060,Analytics,Data Analyst,58.8,"SQL (-4), Python (-2), Statistics (-1)","Recruitment, Project Management, Communication",Skill Gap,Project Manager,100.0
+E061,Analytics,Data Analyst,88.2,Excel (-2),"APIs, Project Management, Communication",Underutilized,Data Analyst,88.2
+E062,HR,HR Executive,63.6,"Communication (-2), Excel (-2)",Python,Needs Upskilling,HR Executive,63.6
+E063,HR,HR Executive,81.8,"Recruitment (-1), Excel (-1)",,Needs Upskilling,HR Executive,81.8
+E064,Operations,Project Manager,90.9,Communication (-1),"Cloud, Statistics",Underutilized,Project Manager,90.9
+E065,Engineering,DevOps Engineer,93.3,Linux (-1),"SQL, Excel",Underutilized,DevOps Engineer,93.3
+E066,Engineering,Backend Developer,85.7,APIs (-2),"Statistics, Project Management, Docker, Excel",Underutilized,Backend Developer,85.7
+E067,Engineering,DevOps Engineer,80.0,"Cloud (-1), Docker (-1), Git (-1)",,Needs Upskilling,DevOps Engineer,80.0
+E068,Engineering,Backend Developer,78.6,"SQL (-1), APIs (-2)",Project Management,Needs Upskilling,Backend Developer,78.6
+E069,Analytics,Data Analyst,76.5,"Excel (-1), Python (-3)",,Needs Upskilling,Data Analyst,76.5
+E070,Engineering,Backend Developer,85.7,Git (-2),Excel,Well Aligned,Backend Developer,85.7
+E071,Engineering,DevOps Engineer,73.3,"Docker (-2), Git (-2)","Excel, Machine Learning, Python",Underutilized,DevOps Engineer,73.3
+E072,Analytics,Data Analyst,94.1,Excel (-1),"APIs, Project Management",Underutilized,Data Analyst,94.1
+E073,Analytics,Data Analyst,94.1,Statistics (-1),"Project Management, Cloud, Recruitment",Underutilized,Data Analyst,94.1
+E074,Operations,Project Manager,81.8,Excel (-2),"Python, Linux, Git, Machine Learning",Underutilized,Project Manager,81.8
+E075,Operations,Project Manager,45.5,"Communication (-4), Project Management (-2)",,Skill Gap,Project Manager,45.5
+E076,HR,HR Executive,54.5,"Communication (-1), Recruitment (-4)",Git,Skill Gap,HR Executive,54.5
+E077,HR,HR Executive,100.0,,"Linux, Cloud",Underutilized,HR Executive,100.0
+E078,Analytics,Data Scientist,80.0,SQL (-3),"Cloud, Power BI, Git",Underutilized,Data Scientist,80.0
+E079,Operations,Project Manager,81.8,Communication (-2),,Needs Upskilling,Project Manager,81.8
+E080,Operations,Project Manager,63.6,"Project Management (-2), Excel (-2)",Cloud,Needs Upskilling,Project Manager,63.6
+E081,HR,HR Executive,90.9,Excel (-1),"Statistics, Cloud",Underutilized,HR Executive,90.9
+E082,Operations,Project Manager,72.7,"Project Management (-1), Excel (-2)",Machine Learning,Needs Upskilling,Project Manager,72.7
+E083,Engineering,Backend Developer,57.1,"Python (-2), APIs (-4)",,Skill Gap,Backend Developer,57.1
+E084,Analytics,Data Analyst,82.4,"SQL (-1), Power BI (-1), Statistics (-1)","Communication, APIs",Underutilized,Data Analyst,82.4
+E085,Analytics,Data Scientist,40.0,"Python (-1), Machine Learning (-4), Statistics (-1), SQL (-3)",Recruitment,Skill Gap,Data Scientist,40.0
+E086,Analytics,Data Analyst,64.7,"SQL (-2), Python (-2), Statistics (-2)","Docker, Git",Underutilized,Data Analyst,64.7
+E087,Operations,Project Manager,63.6,"Communication (-2), Excel (-2)","Python, Cloud",Underutilized,Project Manager,63.6
+E088,Analytics,Data Scientist,100.0,,"Linux, Cloud, Project Management",Underutilized,Data Scientist,100.0
+E089,Analytics,Data Scientist,86.7,Machine Learning (-2),,Well Aligned,Data Scientist,86.7
+E090,Analytics,Data Analyst,70.6,"SQL (-2), Power BI (-3)","Cloud, Machine Learning",Underutilized,Data Scientist,93.3
+E091,Operations,Project Manager,63.6,Communication (-4),"Docker, Python",Underutilized,Project Manager,63.6
+E092,Engineering,Backend Developer,78.6,Git (-3),"Cloud, Docker",Underutilized,Backend Developer,78.6
+E093,Engineering,Backend Developer,64.3,"Python (-1), APIs (-2), Git (-2)",,Needs Upskilling,Backend Developer,64.3
+E094,Operations,Project Manager,100.0,,,Well Aligned,Project Manager,100.0
+E095,Analytics,Data Scientist,46.7,"Machine Learning (-4), Statistics (-4)","Recruitment, Power BI",Skill Gap,Data Scientist,46.7
+E096,Engineering,Backend Developer,78.6,Git (-3),"Statistics, Cloud, Recruitment",Underutilized,Backend Developer,78.6
+E097,Analytics,Data Scientist,86.7,Machine Learning (-2),"Docker, Git",Underutilized,Data Scientist,86.7
+E098,Engineering,DevOps Engineer,100.0,,,Well Aligned,DevOps Engineer,100.0
+E099,Engineering,Backend Developer,64.3,"APIs (-4), Git (-1)","Statistics, Power BI, Communication",Underutilized,Backend Developer,64.3
+E100,Analytics,Data Scientist,66.7,"Python (-1), Machine Learning (-4)",Docker,Needs Upskilling,Data Scientist,66.7
+E101,Engineering,Backend Developer,85.7,SQL (-2),"Project Management, Recruitment, Communication",Underutilized,Backend Developer,85.7
+E102,Operations,Project Manager,100.0,,"Python, APIs",Underutilized,Project Manager,100.0
+E103,Operations,Project Manager,81.8,Communication (-2),"APIs, Python, Machine Learning",Underutilized,Project Manager,81.8
+E104,Analytics,Data Analyst,64.7,"Excel (-2), Python (-1), Power BI (-3)","Recruitment, Communication, Project Management, Machine Learning",Underutilized,HR Executive,90.9
+E105,Operations,Project Manager,36.4,"Project Management (-4), Excel (-3)","Linux, Docker",Skill Gap,DevOps Engineer,46.7
+E106,Engineering,Backend Developer,85.7,SQL (-2),,Well Aligned,Backend Developer,85.7
+E107,Operations,Project Manager,90.9,Excel (-1),"Python, Git",Underutilized,Project Manager,90.9
+E108,Analytics,Data Scientist,60.0,"Python (-4), Machine Learning (-2)",,Needs Upskilling,Data Scientist,60.0
+E109,Operations,Project Manager,90.9,Excel (-1),"Docker, Python, APIs, Power BI",Underutilized,Project Manager,90.9
+E110,Operations,Project Manager,90.9,Communication (-1),Machine Learning,Well Aligned,Project Manager,90.9
+E111,Engineering,DevOps Engineer,86.7,"Git (-1), Linux (-1)",APIs,Well Aligned,DevOps Engineer,86.7
+E112,Operations,Project Manager,72.7,"Communication (-2), Project Management (-1)",,Needs Upskilling,Project Manager,72.7
+E113,Analytics,Data Scientist,66.7,"Statistics (-4), SQL (-1)",Git,Needs Upskilling,Data Scientist,66.7
+E114,Operations,Project Manager,90.9,Communication (-1),Python,Well Aligned,Project Manager,90.9
+E115,HR,HR Executive,18.2,"Communication (-4), Recruitment (-4), Excel (-1)","SQL, Python, Power BI",Skill Gap,Data Analyst,70.6
+E116,Analytics,Data Analyst,76.5,"Excel (-2), Power BI (-2)",Communication,Needs Upskilling,Data Analyst,76.5
+E117,Engineering,DevOps Engineer,60.0,"Cloud (-4), Git (-2)",,Needs Upskilling,DevOps Engineer,60.0
+E118,HR,HR Executive,81.8,Excel (-2),"Machine Learning, APIs",Underutilized,HR Executive,81.8
+E119,Analytics,Data Scientist,80.0,"Python (-2), SQL (-1)",Communication,Needs Upskilling,Data Scientist,80.0
+E120,Engineering,Backend Developer,92.9,Python (-1),"Linux, Cloud",Underutilized,Backend Developer,92.9
