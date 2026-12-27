@@ -1,0 +1,24 @@
+role,skill,required_level
+Data Analyst,SQL,4
+Data Analyst,Excel,4
+Data Analyst,Python,3
+Data Analyst,Power BI,3
+Data Analyst,Statistics,3
+Data Scientist,Python,4
+Data Scientist,Machine Learning,4
+Data Scientist,Statistics,4
+Data Scientist,SQL,3
+Backend Developer,Python,4
+Backend Developer,SQL,3
+Backend Developer,APIs,4
+Backend Developer,Git,3
+DevOps Engineer,Cloud,4
+DevOps Engineer,Docker,4
+DevOps Engineer,Git,3
+DevOps Engineer,Linux,4
+HR Executive,Communication,4
+HR Executive,Recruitment,4
+HR Executive,Excel,3
+Project Manager,Communication,4
+Project Manager,Project Management,4
+Project Manager,Excel,3

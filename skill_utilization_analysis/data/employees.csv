@@ -1,0 +1,121 @@
+employee_id,department,role,skills
+E001,Operations,Project Manager,Project Management:3;Excel:1;Cloud:2;SQL:2;Power BI:3;APIs:3
+E002,HR,HR Executive,Communication:5;Recruitment:5;Excel:3;Linux:4;APIs:4;Docker:3;Power BI:3
+E003,Engineering,Backend Developer,SQL:3;APIs:5;Git:1;Recruitment:2;Communication:4;Power BI:4
+E004,HR,HR Executive,Communication:2;Excel:3
+E005,Analytics,Data Scientist,Python:4;Machine Learning:4;Statistics:4;SQL:3
+E006,HR,HR Executive,Communication:5;Recruitment:3;Excel:3;Git:2;Machine Learning:4;APIs:5;Statistics:4
+E007,Analytics,Data Analyst,SQL:5;Excel:4;Python:3;Power BI:3;Statistics:2;Recruitment:4
+E008,Operations,Project Manager,Communication:5;Project Management:3;Excel:2;Python:3;Cloud:3;APIs:5;SQL:2
+E009,Engineering,DevOps Engineer,Cloud:4;Docker:5;Git:1;Linux:2;Power BI:5;Project Management:3;Communication:5;Excel:2
+E010,Operations,Project Manager,Communication:4;Project Management:3;Excel:1;Statistics:3;Recruitment:3
+E011,Engineering,Backend Developer,Python:5;SQL:4;APIs:5;Git:1
+E012,Engineering,Backend Developer,Python:4;SQL:2;APIs:2;Communication:3;Recruitment:5;Docker:3
+E013,Engineering,Backend Developer,Python:5;SQL:2;APIs:3;Git:3;Project Management:5;Recruitment:2
+E014,Analytics,Data Scientist,Python:4;Statistics:5;SQL:1
+E015,Analytics,Data Scientist,Statistics:5;SQL:3;Project Management:3
+E016,Operations,Project Manager,Communication:5;Project Management:3;Excel:3;Cloud:2
+E017,Operations,Project Manager,Communication:4;Project Management:2;Excel:1
+E018,Engineering,DevOps Engineer,Cloud:2;Docker:3;Git:2;Linux:4;Machine Learning:2;Communication:2;Recruitment:2
+E019,Analytics,Data Analyst,SQL:3;Excel:4;Python:3;Power BI:2;Statistics:3;Project Management:5;Git:5
+E020,Analytics,Data Scientist,Python:3;Machine Learning:5;Statistics:2;SQL:1
+E021,HR,HR Executive,Communication:5;Recruitment:5;Cloud:2
+E022,Operations,Project Manager,Communication:4;Excel:2;SQL:4;APIs:4;Cloud:3;Power BI:4
+E023,Analytics,Data Scientist,Python:3;Machine Learning:4;Statistics:2;Recruitment:3;Cloud:4;Project Management:3;Excel:4
+E024,Analytics,Data Analyst,SQL:4;Excel:4;Python:3;Power BI:4;Git:2;Cloud:2;Project Management:3;Communication:4
+E025,Engineering,Backend Developer,Python:4;SQL:3;APIs:4;Git:1
+E026,Operations,Project Manager,Communication:4;Excel:2;Docker:5;Python:2
+E027,Analytics,Data Analyst,Excel:3;Python:3;Power BI:2;Statistics:1;Linux:4;APIs:3
+E028,Operations,Project Manager,Communication:2;Project Management:5;Excel:3;Docker:5;Git:2;Statistics:3;Recruitment:4
+E029,Engineering,DevOps Engineer,Cloud:3;Docker:2;Git:1;Linux:3;Recruitment:4
+E030,Engineering,Backend Developer,Python:3;SQL:2;APIs:4;Git:3;Recruitment:4;Power BI:2
+E031,Analytics,Data Analyst,SQL:4;Excel:4;Power BI:3;Statistics:3;Recruitment:3;Cloud:4;Docker:2
+E032,Operations,Project Manager,Communication:5;Project Management:5;Excel:2;Power BI:4;Cloud:4
+E033,Operations,Project Manager,Communication:4;Project Management:4;Excel:3;Docker:3;Git:4;Power BI:5;Recruitment:2
+E034,Engineering,Backend Developer,Python:4;SQL:4;APIs:4;Git:2;Project Management:4;Docker:2;Communication:3;Recruitment:4
+E035,Analytics,Data Scientist,Python:3;Statistics:4;SQL:1;Linux:5;Docker:5;Recruitment:3
+E036,Analytics,Data Scientist,Python:2;Machine Learning:2;Statistics:3;SQL:4;APIs:2;Project Management:5;Docker:3
+E037,Engineering,DevOps Engineer,Cloud:5;Docker:4;Git:4;Linux:5;Excel:4;Recruitment:3;SQL:4
+E038,HR,HR Executive,Communication:3;Recruitment:2;Excel:2;Machine Learning:2;Statistics:3
+E039,Analytics,Data Scientist,Python:3;Machine Learning:2;Statistics:4;SQL:3
+E040,Analytics,Data Scientist,Python:4;Machine Learning:5;Statistics:2;SQL:4;Power BI:4;APIs:5;Git:5
+E041,HR,HR Executive,Communication:5;Recruitment:3;Excel:3;Project Management:4;APIs:5;Power BI:3
+E042,Engineering,DevOps Engineer,Cloud:5;Docker:4;Git:1;Excel:2;Recruitment:4;Statistics:5
+E043,Engineering,Backend Developer,Python:4;SQL:3;APIs:4;Git:1;Cloud:4;Recruitment:3;Statistics:2
+E044,Operations,Project Manager,Excel:1;Docker:2;Git:3;Statistics:5;Python:4
+E045,Engineering,Backend Developer,Python:5;SQL:1;APIs:3;Git:1;Cloud:3;Linux:2;Power BI:3;Excel:2
+E046,Operations,Project Manager,Communication:5;Project Management:5;Excel:3;Power BI:2;Machine Learning:5;Cloud:5;SQL:2
+E047,Engineering,DevOps Engineer,Cloud:4;Docker:4;Git:4;Linux:4;SQL:4;Recruitment:4;Statistics:3;Machine Learning:2
+E048,Engineering,Backend Developer,Python:3;SQL:4;APIs:4;Git:3;Docker:3;Project Management:4
+E049,Engineering,Backend Developer,Python:5;SQL:3;APIs:5;Git:1;Power BI:5
+E050,HR,HR Executive,Communication:4;Recruitment:4;Excel:1
+E051,Engineering,Backend Developer,Python:3;SQL:4;APIs:5;Git:3;Machine Learning:4;Statistics:4;Project Management:3;Docker:2
+E052,Operations,Project Manager,Communication:2;Project Management:3;Excel:3;SQL:4;Recruitment:2
+E053,Analytics,Data Scientist,Python:4;Machine Learning:2;Statistics:3;SQL:1;Excel:2;Communication:4;Power BI:5;APIs:5
+E054,Engineering,DevOps Engineer,Cloud:2;Docker:4;Communication:3;APIs:4;Excel:2
+E055,Analytics,Data Scientist,Machine Learning:5;Statistics:5;SQL:4;Power BI:5;Recruitment:4;Excel:2
+E056,HR,HR Executive,Communication:2;Recruitment:3;Excel:3
+E057,Analytics,Data Scientist,Python:5;SQL:4;Excel:4;APIs:4;Docker:5
+E058,Analytics,Data Analyst,SQL:4;Excel:5;Python:2;Power BI:4;Statistics:2;Communication:2;Cloud:3
+E059,Engineering,Backend Developer,Python:5;SQL:3;APIs:4;Git:3;Recruitment:2;Project Management:5;Statistics:4;Cloud:4
+E060,Analytics,Data Analyst,Excel:5;Python:1;Power BI:3;Statistics:2;Recruitment:3;Project Management:5;Communication:5
+E061,Analytics,Data Analyst,SQL:4;Excel:2;Python:3;Power BI:3;Statistics:3;APIs:4;Project Management:4;Recruitment:2;Communication:5
+E062,HR,HR Executive,Communication:2;Recruitment:5;Excel:1;Python:4
+E063,HR,HR Executive,Communication:4;Recruitment:3;Excel:2;Project Management:2;Statistics:2
+E064,Operations,Project Manager,Communication:3;Project Management:4;Excel:4;Cloud:5;Git:2;Statistics:3
+E065,Engineering,DevOps Engineer,Cloud:4;Docker:4;Git:3;Linux:3;SQL:3;Excel:3;Python:2
+E066,Engineering,Backend Developer,Python:4;SQL:4;APIs:2;Git:3;Statistics:5;Project Management:4;Docker:4;Excel:5
+E067,Engineering,DevOps Engineer,Cloud:3;Docker:3;Git:2;Linux:4
+E068,Engineering,Backend Developer,Python:4;SQL:2;APIs:2;Git:4;Communication:2;Project Management:5
+E069,Analytics,Data Analyst,SQL:4;Excel:3;Power BI:3;Statistics:3
+E070,Engineering,Backend Developer,Python:5;SQL:3;APIs:4;Git:1;Communication:2;Excel:5;Linux:2;Statistics:2
+E071,Engineering,DevOps Engineer,Cloud:4;Docker:2;Git:1;Linux:4;Excel:3;Machine Learning:3;Python:3
+E072,Analytics,Data Analyst,SQL:4;Excel:3;Python:4;Power BI:3;Statistics:3;APIs:4;Project Management:3
+E073,Analytics,Data Analyst,SQL:4;Excel:4;Python:3;Power BI:3;Statistics:2;Project Management:5;Cloud:4;Recruitment:4
+E074,Operations,Project Manager,Communication:4;Project Management:5;Excel:1;Python:3;Linux:3;Git:4;Machine Learning:3
+E075,Operations,Project Manager,Project Management:2;Excel:3
+E076,HR,HR Executive,Communication:3;Excel:3;Git:3
+E077,HR,HR Executive,Communication:4;Recruitment:4;Excel:3;Linux:5;Machine Learning:2;Cloud:3
+E078,Analytics,Data Scientist,Python:4;Machine Learning:5;Statistics:4;Cloud:4;Power BI:5;Git:4;Project Management:2
+E079,Operations,Project Manager,Communication:2;Project Management:5;Excel:4;Statistics:2
+E080,Operations,Project Manager,Communication:4;Project Management:2;Excel:1;Python:2;Cloud:3
+E081,HR,HR Executive,Communication:4;Recruitment:5;Excel:2;Statistics:5;Cloud:4;Project Management:2
+E082,Operations,Project Manager,Communication:4;Project Management:3;Excel:1;Recruitment:2;Machine Learning:5
+E083,Engineering,Backend Developer,Python:2;SQL:3;Git:4
+E084,Analytics,Data Analyst,SQL:3;Excel:5;Python:4;Power BI:2;Statistics:2;Communication:4;APIs:3
+E085,Analytics,Data Scientist,Python:3;Statistics:3;Recruitment:4
+E086,Analytics,Data Analyst,SQL:2;Excel:4;Python:1;Power BI:3;Statistics:1;Recruitment:2;Docker:4;Git:5
+E087,Operations,Project Manager,Communication:2;Project Management:4;Excel:1;Python:4;Cloud:3;SQL:2
+E088,Analytics,Data Scientist,Python:5;Machine Learning:4;Statistics:5;SQL:3;Recruitment:2;Linux:3;Cloud:5;Project Management:5
+E089,Analytics,Data Scientist,Python:4;Machine Learning:2;Statistics:4;SQL:3;Power BI:2
+E090,Analytics,Data Analyst,SQL:2;Excel:4;Python:4;Statistics:4;Cloud:4;Machine Learning:5
+E091,Operations,Project Manager,Project Management:4;Excel:4;Git:2;Docker:4;Python:4;Statistics:2
+E092,Engineering,Backend Developer,Python:4;SQL:4;APIs:5;Cloud:4;Docker:4
+E093,Engineering,Backend Developer,Python:3;SQL:4;APIs:2;Git:1
+E094,Operations,Project Manager,Communication:4;Project Management:4;Excel:3;SQL:2;Statistics:2
+E095,Analytics,Data Scientist,Python:5;SQL:3;Recruitment:4;Power BI:3;Linux:2
+E096,Engineering,Backend Developer,Python:4;SQL:4;APIs:4;Statistics:3;Cloud:4;Recruitment:3
+E097,Analytics,Data Scientist,Python:4;Machine Learning:2;Statistics:4;SQL:3;Docker:5;Project Management:2;Git:5;APIs:2
+E098,Engineering,DevOps Engineer,Cloud:4;Docker:5;Git:3;Linux:4
+E099,Engineering,Backend Developer,Python:5;SQL:3;Git:2;Statistics:5;Power BI:4;Communication:4
+E100,Analytics,Data Scientist,Python:3;Statistics:5;SQL:3;Communication:2;Docker:3
+E101,Engineering,Backend Developer,Python:5;SQL:1;APIs:4;Git:4;Project Management:5;Machine Learning:2;Recruitment:5;Communication:5
+E102,Operations,Project Manager,Communication:4;Project Management:4;Excel:3;Python:4;APIs:4;SQL:2
+E103,Operations,Project Manager,Communication:2;Project Management:5;Excel:4;APIs:5;Python:3;Git:2;Machine Learning:5
+E104,Analytics,Data Analyst,SQL:4;Excel:2;Python:2;Statistics:3;Recruitment:4;Communication:5;Project Management:5;Machine Learning:4
+E105,Operations,Project Manager,Communication:4;Linux:4;Statistics:2;Docker:3
+E106,Engineering,Backend Developer,Python:4;SQL:1;APIs:4;Git:3;Recruitment:2
+E107,Operations,Project Manager,Communication:5;Project Management:4;Excel:2;Python:3;Git:3
+E108,Analytics,Data Scientist,Machine Learning:2;Statistics:5;SQL:4
+E109,Operations,Project Manager,Communication:5;Project Management:4;Excel:2;Docker:4;Python:3;APIs:5;Power BI:4
+E110,Operations,Project Manager,Communication:3;Project Management:4;Excel:3;Machine Learning:5
+E111,Engineering,DevOps Engineer,Cloud:4;Docker:4;Git:2;Linux:3;APIs:4;Recruitment:2
+E112,Operations,Project Manager,Communication:2;Project Management:3;Excel:4;Power BI:2
+E113,Analytics,Data Scientist,Python:4;Machine Learning:4;SQL:2;Cloud:2;Git:4;Docker:2
+E114,Operations,Project Manager,Communication:3;Project Management:4;Excel:3;Python:5
+E115,HR,HR Executive,Excel:2;SQL:4;Python:3;Power BI:4;Cloud:2
+E116,Analytics,Data Analyst,SQL:5;Excel:2;Python:3;Power BI:1;Statistics:4;Communication:4
+E117,Engineering,DevOps Engineer,Docker:5;Git:1;Linux:4
+E118,HR,HR Executive,Communication:5;Recruitment:4;Excel:1;Machine Learning:4;Linux:2;APIs:4
+E119,Analytics,Data Scientist,Python:2;Machine Learning:4;Statistics:4;SQL:2;Power BI:2;Communication:5;Project Management:2
+E120,Engineering,Backend Developer,Python:3;SQL:3;APIs:5;Git:4;Linux:4;Cloud:4;Excel:2
